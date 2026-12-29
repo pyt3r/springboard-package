@@ -2,14 +2,13 @@
 Springboard - Machine Learning for Engineers
 =============================================================
 
+Coursework and a capstone from a 4-month Springboard program, **Machine Learning for Engineers**.
+
+This repository holds the mini-project notebooks, the capstone notebooks, and a short curriculum outline. The work covers data exploration, classical machine learning, deep learning, computer vision, NLP, and model deployment.
+
 .. contents::
    :depth: 2
    :local:
-
-Course Overview
----------------
-
-This repository contains the complete coursework and projects from a **4-month intensive Springboard course titled "Machine Learning for Engineers"**. The curriculum covers fundamental machine learning concepts, from data exploration and feature engineering to deep learning, computer vision, NLP, and model deployment.
 
 Course Curriculum
 -----------------
@@ -116,13 +115,12 @@ Capstone Project
 ~~~~~~~~~~~~~~~~
 
 **Bitcoin Price Direction Prediction** (`capstone/ <capstone/>`_)
-   * Predicts next-day Bitcoin price direction using momentum indicators and technical analysis
-   * Implements comprehensive feature engineering (volatility, volume, momentum indicators)
-   * Compares baseline models (Logistic Regression, Random Forest, ARIMA) with deep learning models (Feedforward NN, LSTM)
-   * Uses proper time series validation to prevent data leakage
-   * Achieves meaningful predictive performance with a defensive bias useful for risk management
 
-   See `capstone/README.rst <capstone/README.rst>`_ for detailed project documentation.
+The capstone asks whether recent price and volume history can forecast the next day's Bitcoin move. It builds momentum, volatility, and volume features, then labels each day as up, down, or stationary using a 1% threshold so small noise is left out.
+
+Baselines are logistic regression, random forest, and ARIMA. Those are compared with a feedforward network and an LSTM. Splits stay in time order, and scaling uses only the training window, so later days do not leak into earlier fits.
+
+The notebooks walk through exploration, features and target, baselines, and the neural models. See `capstone/README.rst <capstone/README.rst>`_ for the full project notes.
 
 Repository Structure
 --------------------
@@ -144,4 +142,3 @@ Repository Structure
     │   ├── 3_Model.ipynb
     │   └── README.rst
     └── README.rst             # This file
-
